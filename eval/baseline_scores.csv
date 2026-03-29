@@ -1,0 +1,4 @@
+filename,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy
+doc1,false,false,0.4,0.5
+doc2,true,false,0.6,0.6
+doc3,false,false,0.3,0.4

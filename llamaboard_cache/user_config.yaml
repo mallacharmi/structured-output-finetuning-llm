@@ -1,0 +1,7 @@
+cache_dir: null
+hub_name: huggingface
+lang: en
+last_model: Mistral-7B-Instruct-v0.1
+path_dict:
+  Llama-3-8B-Instruct: Mistral-7B-Instruct-v0.1
+  Mistral-7B-Instruct-v0.1: TinyLlama/TinyLlama-1.1B-Chat-v1.0
