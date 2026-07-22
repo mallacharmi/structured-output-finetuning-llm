@@ -1,4 +1,21 @@
-filename,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy
-doc1,true,true,0.8,0.7
-doc2,true,true,0.85,0.75
-doc3,true,false,0.7,0.65
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+EVAL-INV-01,"{   ""vendor"": ""Quantum Retail"",   ""invoice_number""",true,true,1.0,1.0,Succeeded
+EVAL-INV-02,"{   ""vendor"": ""Nova Software"",   ""invoice_number"":",true,true,1.0,1.0,Succeeded
+EVAL-INV-03,"{   ""vendor"": ""Nova Software"",   ""invoice_number"":",true,true,1.0,1.0,Succeeded
+EVAL-INV-04,"```json {   ""vendor"": ""Nova Software"",   ""invoice_",false,false,1.0,1.0,Failed: markdown_code_fence
+EVAL-INV-05,"{   ""vendor"": ""Alpha Logistics"",   ""invoice_number",true,true,1.0,1.0,Succeeded
+EVAL-INV-06,"{   ""vendor"": ""Alpha Logistics"",   ""invoice_number",true,true,1.0,1.0,Succeeded
+EVAL-INV-07,"{   ""vendor"": ""Acme Industrial Supplies"",   ""invoi",true,true,1.0,1.0,Succeeded
+EVAL-INV-08,"{   ""vendor"": ""Beta consulting Services"",   ""invoi",true,false,0.89,1.0,Failed: missing_key
+EVAL-INV-09,"{   ""vendor"": ""Apex Electronics"",   ""invoice_numbe",true,true,1.0,1.0,Succeeded
+EVAL-INV-10,"{   ""vendor"": ""Pinnacle Hardware"",   ""invoice_numb",true,true,1.0,1.0,Succeeded
+EVAL-INV-11,"{   ""vendor"": ""Apex Electronics"",   ""invoice_numbe",true,true,1.0,1.0,Succeeded
+EVAL-INV-12,"{   ""vendor"": ""Delta Healthcare"",   ""invoice_numbe",true,true,1.0,1.0,Succeeded
+EVAL-PO-01,"{   ""buyer"": ""Synergy Consultants"",   ""supplier"": ",true,true,1.0,1.0,Succeeded
+EVAL-PO-02,"{   ""buyer"": ""Enterprise Logistics Ltd"",   ""suppli",true,true,1.0,0.88,Failed: value_type_mismatch
+EVAL-PO-03,"{   ""buyer"": ""Apex Solutions Inc"",   ""supplier"": """,true,true,1.0,1.0,Succeeded
+EVAL-PO-04,"{   ""buyer"": ""National Health Service"",   ""supplie",true,true,1.0,1.0,Succeeded
+EVAL-PO-05,"{   ""buyer"": ""Matrix Manufacturing"",   ""supplier"":",true,true,1.0,1.0,Failed: hallucinated_field
+EVAL-PO-06,"{   ""buyer"": ""Consolidated Industries"",   ""supplie",true,true,1.0,1.0,Succeeded
+EVAL-PO-07,"{   ""buyer"": ""Matrix Manufacturing"",   ""supplier"":",true,true,1.0,1.0,Succeeded
+EVAL-PO-08,"{   ""buyer"": ""Apex Solutions Inc"",   ""supplier"": """,true,true,1.0,0.88,Failed: date_format_mismatch

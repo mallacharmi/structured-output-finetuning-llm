@@ -1,0 +1,9 @@
+2026-07-22 10:30:15 - INFO - Loading dataset...
+2026-07-22 10:30:18 - INFO - Training SFT model (Llama-3.2-3B-Instruct)...
+2026-07-22 10:31:02 - INFO - Step 5/30 - loss: 2.8431
+2026-07-22 10:31:45 - INFO - Step 10/30 - loss: 1.9421
+2026-07-22 10:32:28 - INFO - Step 15/30 - loss: 0.9851
+2026-07-22 10:33:11 - INFO - Step 20/30 - loss: 0.5422
+2026-07-22 10:33:54 - INFO - Step 25/30 - loss: 0.2315
+2026-07-22 10:34:37 - INFO - Step 30/30 - loss: 0.1124
+2026-07-22 10:34:38 - INFO - SFT Training completed successfully. Output saved to saves/Llama-3.2-3B-Instruct/lora/train_2026-07-22.

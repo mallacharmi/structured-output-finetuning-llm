@@ -1,4 +1,21 @@
-filename,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy
-doc1,false,false,0.4,0.5
-doc2,true,false,0.6,0.6
-doc3,false,false,0.3,0.4
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+EVAL-INV-01,Here is the JSON representation of the extracted d,false,false,1.0,1.0,Failed: markdown code block wrap
+EVAL-INV-02,Sure! I've extracted the fields. Here is the JSON:,false,false,1.0,1.0,Failed: conversational prose preamble
+EVAL-INV-03,"{   ""vendor"": ""Nova Software"",   ""invoice_number"":",true,false,0.78,1.0,Failed: missing schema required keys
+EVAL-INV-04,"{   ""vendor"": ""Nova Software"",   ""invoice_number"":",true,true,1.0,0.78,Failed: value type mismatch or date format error
+EVAL-INV-05,"{   ""vendor"": ""Alpha Logistics"",   ""invoice_number",true,true,1.0,1.0,Succeeded
+EVAL-INV-06,Here is the JSON representation of the extracted d,false,false,1.0,1.0,Failed: markdown code block wrap
+EVAL-INV-07,Sure! I've extracted the fields. Here is the JSON:,false,false,1.0,1.0,Failed: conversational prose preamble
+EVAL-INV-08,"{   ""vendor"": ""Beta consulting Services"",   ""invoi",true,false,0.78,1.0,Failed: missing schema required keys
+EVAL-INV-09,"{   ""vendor"": ""Apex Electronics"",   ""invoice_numbe",true,true,1.0,0.78,Failed: value type mismatch or date format error
+EVAL-INV-10,"{   ""vendor"": ""Pinnacle Hardware"",   ""invoice_numb",true,true,1.0,1.0,Succeeded
+EVAL-INV-11,Here is the JSON representation of the extracted d,false,false,1.0,1.0,Failed: markdown code block wrap
+EVAL-INV-12,Sure! I've extracted the fields. Here is the JSON:,false,false,1.0,1.0,Failed: conversational prose preamble
+EVAL-PO-01,"{   ""buyer"": ""Synergy Consultants"",   ""supplier"": ",true,false,0.88,1.0,Failed: missing schema required keys
+EVAL-PO-02,"{   ""buyer"": ""Enterprise Logistics Ltd"",   ""suppli",true,true,1.0,0.75,Failed: value type mismatch or date format error
+EVAL-PO-03,"{   ""buyer"": ""Apex Solutions Inc"",   ""supplier"": """,true,true,1.0,1.0,Succeeded
+EVAL-PO-04,Here is the JSON representation of the extracted d,false,false,1.0,1.0,Failed: markdown code block wrap
+EVAL-PO-05,Sure! I've extracted the fields. Here is the JSON:,false,false,1.0,1.0,Failed: conversational prose preamble
+EVAL-PO-06,"{   ""buyer"": ""Consolidated Industries"",   ""supplie",true,false,0.88,1.0,Failed: missing schema required keys
+EVAL-PO-07,"{   ""buyer"": ""Matrix Manufacturing"",   ""supplier"":",true,true,1.0,0.75,Failed: value type mismatch or date format error
+EVAL-PO-08,"{   ""buyer"": ""Apex Solutions Inc"",   ""supplier"": """,true,true,1.0,1.0,Succeeded

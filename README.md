@@ -32,30 +32,30 @@ The goal is to improve the **parse success rate** and ensure consistent machine-
 
 ## Results
 
-- Parse Success Rate improved from **33% → 75%**
-- Key Accuracy improved significantly
-- Output consistency improved after fine-tuning
+- Parse Success Rate improved from **20% → 75%**
+- Key Accuracy improved significantly (**76% → 97.5%**)
+- Output value consistency improved (Value Accuracy up to **93.8%**)
 
 ---
 
 ## Key Learnings
 
-- Fine-tuning improves structured output reliability
-- Prompt engineering alone is not sufficient
-- Data quality is more important than data quantity
+- Fine-tuning improves structured output reliability and format enforcement.
+- Prompt engineering alone cannot guarantee value-level type casting and ISO transformations.
+- Data quality and schema constraint training are more important than data quantity.
 
 ---
 
 ## Limitations
 
-- Small dataset limits generalization
-- Lightweight model (distilgpt2) cannot perfectly enforce JSON format
+- Small dataset limits model coverage of exotic layouts.
+- Lightweight model (Llama-3.2-3B-Instruct) can still leak formatting (like markdown code fences) on edge cases.
 
 ---
 
 ## Conclusion
 
-Fine-tuning is more effective than prompt engineering for production-level structured data extraction tasks.
+Fine-tuning is the preferred approach for production structured data extraction where machine-readability is a hard constraint.
 
 ---
 
